@@ -1,0 +1,33 @@
+# Flutter/Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+*.iml
+
+# Android
+android/.gradle
+android/captures/
+android/gradlew
+android/gradlew.bat
+android/local.properties
+android/**/GeneratedPluginRegistrant.java
+android/key.properties
+*.jks
+
+# iOS (not used but just in case)
+ios/Flutter/.last_build_id
+ios/Pods/
+ios/.symlinks/
+
+# Misc
+*.pyc
+*.log
+analyze_output.txt
+.idea/
+*.ipr
+*.iws
+.DS_Store
